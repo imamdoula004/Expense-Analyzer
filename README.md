@@ -23,25 +23,6 @@ A Python desktop app for tracking personal expenses with CSV storage, category-w
 - NumPy Linear Regression
 - Provides trend prediction for daily expenses
 
-# Installation
-
-Clone the repository:
-
-` git clone https://github.com/yourusername/expense-tracker.git
-cd expense-tracker`
-
-Install dependencies:
-
-`pip install matplotlib numpy`
-
-
-Tkinter is included with Python by default.
-Pillow is optional if you want to add icons.
-
-# Run the application:
-
-`python main.py`
-
 # Usage
 
 - Add Expense: Fill in the date, category, amount, and note, then click Add Expense.
@@ -67,8 +48,6 @@ Pillow is optional if you want to add icons.
 - Export charts as images
 - Multi-user support with authentication
 
-# License
-This project is open-source under the MIT License.
 
 ---
 
